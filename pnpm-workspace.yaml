@@ -2,3 +2,6 @@ packages:
   - "."
   - "libs/*"
   - "../extends-zustand/libs/zustand-lib"
+
+overrides:
+  vite: '8.3.7'
